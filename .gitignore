@@ -1,0 +1,17 @@
+.DS_Store
+.vercel
+node_modules
+dist
+*.log
+
+# Local verification screenshots
+*-home.png
+*-menu.png
+*-contact*.png
+*-case-studies*.png
+case-studies-sharp.png
+dropdown-services.png
+mobile-dropdown-menu.png
+desktop-*.png
+dark-*.png
+route-*.png
